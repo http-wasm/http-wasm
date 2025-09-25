@@ -696,7 +696,7 @@ Here are some `body_kind` specific notes about `read_body`:
   the request body because it was already read.
 * `feature_buffer_response` is required to read the response body produced by
   the next handler defined on the host inside `handle_response`. To enable it,
-  call `enable_features` beforehand. Otherwise, the gues tmay read EOF because
+  call `enable_features` beforehand. Otherwise, the guest may read EOF because
   the downstream handler already consumed it.
 
 ### `write_body`
